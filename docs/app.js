@@ -4,9 +4,16 @@ const FALLBACK = {
   "appName": "Mortal Reader",
   "versionName": "0.4.1",
   "sitesEnabled": 237,
-  "updatedAt": "2026-12-02T08:15:23Z",
-  "commit": "9de68c2",
-  "release": null,
+  "updatedAt": "2026-12-02T08:17:59Z",
+  "commit": "38ccb92",
+  "release": {
+    "name": "Stable",
+    "tag": "V0.4.1",
+    "body": "Restauración",
+    "publishedAt": "2026-12-02T08:17:52Z",
+    "url": "https://github.com/Lenoxlkz/Mortal-Reader-App/releases/tag/V0.4.1",
+    "downloadUrl": ""
+  },
   "repo": "https://github.com/Lenoxlkz/Mortal-Reader-App"
 };
 // sync:fallback:end
