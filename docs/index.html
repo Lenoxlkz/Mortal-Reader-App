@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Standalone Android app for reading manga, manhwa, and light novels, and watching anime—all in one place and in multiple languages."
+    />
+    <meta property="og:title" content="Mortal Reader" />
+    <meta property="og:image" content="https://lenoxlkz.github.io/Mortal-Reader-App/img/logo/logo.jpg" />
+    <title>Mortal Reader</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500;1,600&display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="logo.css" />
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="refine.css" />
+    <link rel="stylesheet" href="suggest.css" />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <div class="poster" data-poster aria-hidden="true"></div>
+    <div class="poster-veil" aria-hidden="true"></div>
+    <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+    <header class="bar">
+      <div class="bar-inner">
+        <a class="brand" href="#contenido">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5V18c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V4.5C17 4 14 4.5 12 6zM12 6v13.5" /></svg>
+          <span>Mortal Reader</span>
+        </a>
+        <div class="bar-end">
+          <span class="status"><i class="dot" aria-hidden="true"></i><span data-status>Sincronizando</span></span>
+          <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
+            <button type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a class="gh-btn" data-profile href="https://github.com/Lenoxlkz" target="_blank" rel="noopener">
+            <svg class="gh-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" /></svg>
+            <span class="gh-label" data-i18n="profile">Perfil</span>
+            <span class="gh-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main id="contenido">
+      <div class="wrap">
+        <section class="hero">
+          <div class="mark-bg" aria-hidden="true">MORTAL</div>
+          <div>
+            <p class="eyebrow rise" data-i18n="kicker">Puente local</p>
+            <div class="title-row">
+              <span class="hero-logo rise" aria-hidden="true"><img src="img/logo/logo.jpg" alt="" decoding="async" /></span>
+              <h1 class="wordmark rise">
+                Mortal<br />
+                <i>Reader</i>
+              </h1>
+            </div>
+            <span class="cut"></span>
+            <p class="lede" data-i18n="lede">
+              Una aplicación Android independiente. Diferentes sitios. Una experiencia unificada. Lee, explora y reproduce. Manga, Manhwa, Novelas ligeras y Anime. Diferentes sitios web desde un solo lugar. GeckoView como motor de navegación. Sin cuentas propias de Mortal Reader. Todo se queda en el dispositivo. Administra sitios y cuentas desde una app.
+            </p>
+            <div class="actions">
+              <a class="btn solid" data-version-btn href="https://github.com/Lenoxlkz/Mortal-Reader-App/releases/latest">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14" /></svg>
+                <span data-download>Descargar versión</span>
+              </a>
+              <a class="btn wa" href="https://whatsapp.com/channel/0029Vb90L58F1YlaitN2hx3R" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8z" /></svg>
+                <span data-x="wa">WhatsApp</span>
+              </a>
+              <a class="btn ghost" data-repo href="https://github.com/Lenoxlkz/Mortal-Reader-App">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+                <span data-i18n="repo">Ver repositorio</span>
+              </a>
+              <button type="button" class="btn ghost" data-suggest>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4z" /></svg>
+                <span data-suggest-i18n="button">Enviar sugerencia para añadir sitios web</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="phone-sec reveal">
+          <aside class="phone" data-i18n-aria="phoneAria" aria-label="Vista de la app">
+            <div class="screen">
+              <div class="screen-top">
+                <span class="eyebrow" data-i18n="phoneLabel">En el teléfono</span>
+                <span class="tick"></span>
+              </div>
+              <ul class="rows">
+                <li>
+                  <span class="row-name">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h10a3 3 0 0 1 3 3v12H8a3 3 0 0 0-3 3zM5 5v18" /></svg>
+                    <span data-i18n="read">Lectura</span>
+                  </span>
+                  <span class="chips"><span class="chip">ES</span><span class="chip">EN</span><span class="chip">Multi</span></span>
+                </li>
+                <li>
+                  <span class="row-name">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3z" /></svg>
+                    <span data-i18n="novel">Novela</span>
+                  </span>
+                  <span class="chips"><span class="chip">ES</span><span class="chip">EN</span><span class="chip">Multi</span></span>
+                </li>
+                <li>
+                  <span class="row-name">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6 10 6-10 6z" /></svg>
+                    <span data-i18n="play">Reproducción</span>
+                  </span>
+                  <span class="chips"><span class="chip">ES</span><span class="chip">EN</span><span class="chip">Multi</span></span>
+                </li>
+              </ul>
+              <p class="phone-note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v6c0 4.2 2.8 7.4 7 9 4.2-1.6 7-4.8 7-9V6z" /></svg>
+                <span data-i18n="phoneNote">El contenido permanece alojado en sus respectivos sitios web externos. Navegación más segura que la habitual: el DNS de AdGuard va integrado para reforzar la privacidad. Pero no asegura que todo sea confiable.</span>
+              </p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="shots reveal" data-shots hidden>
+          <p class="eyebrow" data-x="shotsK">Así se ve</p>
+          <h2 class="serif" data-x="shotsT">La app, por dentro.</h2>
+          <div class="shot-row" data-row></div>
+        </section>
+
+        <section class="stats reveal" data-i18n-aria="statsAria" aria-label="Estado del repositorio">
+          <div class="stat"><span class="eyebrow" data-i18n="statVersion">Versión</span><strong data-version>—</strong></div>
+          <div class="stat"><span class="eyebrow" data-i18n="statSites">Sitios en el puente</span><strong data-sites>—</strong></div>
+          <div class="stat"><span class="eyebrow" data-i18n="statPublished">Publicado</span><strong data-published>—</strong></div>
+        </section>
+        <p class="note" data-note>Consultando el repositorio…</p>
+
+        <section class="catalog reveal">
+          <div>
+            <p class="eyebrow" data-i18n="catalogKicker">El catálogo</p>
+            <h2 class="serif" data-i18n="catalogTitle">Un punto por sitio.</h2>
+            <p class="quiet" data-i18n="catalogBody">El número se actualiza cuando cambia el repositorio. Los enlaces viven solo dentro de la app.</p>
+          </div>
+          <div>
+            <div class="constellation" data-stars aria-hidden="true"></div>
+            <p class="quiet" data-count-line>Consultando el catálogo…</p>
+          </div>
+        </section>
+
+        <section class="principles reveal">
+          <article class="card">
+            <div class="card-top">
+              <span class="row-name">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v18H8zM10 19h4" /></svg>
+                <span data-i18n="p1k">Teléfono</span>
+              </span>
+              <span>01</span>
+            </div>
+            <h3 data-i18n="p1t">Sin cuenta propia</h3>
+            <p data-i18n="p1b">Mortal Reader no requiere cuentas propias ni utiliza un servidor central para alojar el contenido. La navegación y las interacciones se realizan directamente con los sitios externos, que mantienen sus propias políticas de privacidad y seguimiento.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <span class="row-name">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3z" /></svg>
+                <span data-i18n="p2k">Lectura</span>
+              </span>
+              <span>02</span>
+            </div>
+            <h3 data-i18n="p2t">Todo en uno</h3>
+            <p data-i18n="p2b">Manga, manhwa, novela y anime, en español, inglés o varios idiomas, dentro de una sola herramienta.</p>
+          </article>
+          <article class="card">
+            <div class="card-top">
+              <span class="row-name">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12M8 16h12M4 8h.01M4 16h.01M10 4l-2 16" /></svg>
+                <span data-i18n="p3k">Puente</span>
+              </span>
+              <span>03</span>
+            </div>
+            <h3 data-i18n="p3t">Solo un puente</h3>
+            <p data-i18n="p3b">La app no aloja el contenido. Abre el sitio. El resto es de quien lo publica.</p>
+          </article>
+        </section>
+
+        <details class="notices reveal">
+          <summary class="eyebrow" data-i18n="noticeKicker">Aviso</summary>
+          <article class="notice"><span class="mark" aria-hidden="true">✦</span><span data-i18n="n1">Esta aplicación ha sido concebida exclusivamente como una herramienta «Todo en Uno». Su esencia no trasciende más allá de esta funcionalidad unificada.</span></article>
+          <article class="notice"><span class="mark" aria-hidden="true">✦</span><span data-i18n="n2">Es imperativo aclarar que los anuncios emergentes o las páginas caídas que no respondan son responsabilidad absoluta de los autores de dichas páginas externas. Esta aplicación no guarda relación alguna con dichos contenidos ni su gestión.</span></article>
+          <article class="notice"><span class="mark" aria-hidden="true">✦</span><span data-i18n="n3">No podemos garantizar que el usuario se vea exento de presenciar publicidad en sitios de terceros.</span></article>
+        </details>
+
+        <section class="release reveal" data-release hidden>
+          <div>
+            <p class="eyebrow" data-i18n="releaseKicker">Última actualización</p>
+            <h2 data-release-name></h2>
+            <p data-release-body></p>
+          </div>
+          <a class="btn ghost" data-release-link href="https://github.com/Lenoxlkz/Mortal-Reader-App/releases"><span data-i18n="releaseLink">Ver release</span></a>
+        </section>
+
+        <section class="channel reveal">
+          <div>
+            <p class="eyebrow" data-x="waK">Comunidad</p>
+            <h2 data-x="waT">Canal de WhatsApp</h2>
+            <p class="quiet" data-x="waB">Novedades, versiones y avisos de Mortal Reader, directo en tu teléfono.</p>
+          </div>
+          <a class="btn wa" href="https://whatsapp.com/channel/0029Vb90L58F1YlaitN2hx3R" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8z" /></svg>
+            <span data-x="waBtn">Unirme al canal</span>
+          </a>
+        </section>
+
+        <footer class="foot">
+          <div class="foot-text">
+            <p data-i18n="foot">Mortal Reader ~ El contenido no es de esta app.</p>
+            <a data-repo href="https://github.com/Lenoxlkz/Mortal-Reader-App">Lenoxlkz / Mortal-Reader-App</a>
+          </div>
+          <button type="button" class="admin-pill" data-admin-open aria-haspopup="dialog">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 0 1 5 5v3h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h1V7a5 5 0 0 1 5-5zm-3 8h6V7a3 3 0 0 0-6 0z" /></svg>
+            <span data-admin-i18n="open">Panel admin</span>
+          </button>
+        </footer>
+      </div>
+    </main>
+    <dialog class="suggest-modal" data-suggest-modal>
+      <form class="suggest-card" data-suggest-form>
+        <div class="suggest-top">
+          <h2 data-suggest-i18n="title">Sugerir un sitio web</h2>
+          <button type="button" class="suggest-x" data-suggest-close aria-label="Cerrar">×</button>
+        </div>
+        <div data-suggest-fields>
+          <p class="quiet" data-suggest-i18n="help">Escríbelo como se lo contarías a alguien. Qué sitio es, para leer o ver, y en qué idioma.</p>
+          <label class="suggest-field">
+            <span data-suggest-i18n="textLabel">Tu sugerencia</span>
+            <textarea name="text" data-suggest-text required minlength="12" maxlength="2000" placeholder="Por ejemplo: un sitio de novelas en inglés. Se llama … y el enlace es …"></textarea>
+          </label>
+          <label class="suggest-field">
+            <span data-suggest-i18n="urlLabel">Enlace del sitio, si lo tienes</span>
+            <input name="url" type="url" inputmode="url" autocomplete="off" placeholder="https://" />
+          </label>
+          <fieldset class="suggest-langs">
+            <legend data-suggest-i18n="langLabel">Idioma del sitio</legend>
+            <label><input type="radio" name="siteLang" value="ES" /> ES</label>
+            <label><input type="radio" name="siteLang" value="EN" /> EN</label>
+            <label><input type="radio" name="siteLang" value="Multi" /> Multi</label>
+            <label><input type="radio" name="siteLang" value="" checked /> <span data-suggest-i18n="langAny">No lo sé</span></label>
+          </fieldset>
+          <label class="suggest-trap" aria-hidden="true">
+            <span>Company</span>
+            <input name="company" tabindex="-1" autocomplete="off" />
+          </label>
+        </div>
+        <div class="suggest-blocked" data-suggest-blocked hidden>
+          <p data-suggest-i18n="blockedTitle">Sugerencias desactivadas</p>
+          <p class="quiet" data-suggest-i18n="blockedBody">El envío de sugerencias está bloqueado de manera indefinida.</p>
+        </div>
+        <p class="suggest-note" data-suggest-note></p>
+        <div class="suggest-actions">
+          <button type="submit" class="btn solid" data-suggest-send>Enviar sugerencia</button>
+          <button type="button" class="btn ghost" data-suggest-close data-suggest-i18n="cancel">Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog class="suggest-modal admin-modal" data-admin-modal>
+      <div class="suggest-card admin-card">
+        <div class="suggest-top">
+          <div>
+            <p class="eyebrow" data-admin-i18n="kicker">Acceso</p>
+            <h2 data-admin-i18n="title">Panel de administración</h2>
+          </div>
+          <button type="button" class="suggest-x" data-admin-close aria-label="Cerrar">×</button>
+        </div>
+        <form class="admin-login" data-admin-login>
+          <p class="quiet" data-admin-i18n="loginHelp">Inicia sesión para controlar el envío de sugerencias.</p>
+          <label class="suggest-field" data-admin-user-field>
+            <span data-admin-i18n="userLabel">Usuario</span>
+            <input name="username" type="text" autocomplete="username" required />
+            <small class="admin-hint" data-admin-user-hint></small>
+          </label>
+          <div class="suggest-field" data-admin-pass-field>
+            <label for="admin-pass" data-admin-i18n="passLabel">Contraseña</label>
+            <div class="admin-pass">
+              <input id="admin-pass" name="password" type="password" autocomplete="current-password" required />
+              <button type="button" class="admin-eye" data-admin-eye aria-pressed="false">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" data-eye-open><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" data-eye-shut hidden><path d="M3 3l18 18M10.6 6.2A11 11 0 0 1 12 6c6 0 10 6 10 6a18 18 0 0 1-3.1 3.5M6.2 6.2C3.6 8 2 12 2 12s4 6 10 6c1.1 0 2.2-.2 3.2-.6" /><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" /></svg>
+              </button>
+            </div>
+            <small class="admin-hint" data-admin-pass-hint></small>
+          </div>
+          <p class="suggest-note" data-admin-login-note role="status"></p>
+          <div class="suggest-actions">
+            <button type="submit" class="btn solid" data-admin-login-send>Entrar</button>
+          </div>
+        </form>
+        <div class="admin-panel" data-admin-panel hidden>
+          <p class="quiet" data-admin-i18n="panelHelp">Controla si la página puede recibir sugerencias nuevas.</p>
+          <div class="admin-status" data-admin-status>
+            <span class="admin-dot" data-admin-dot aria-hidden="true"></span>
+            <div>
+              <strong data-admin-status-text>—</strong>
+              <p class="quiet" data-admin-status-detail></p>
+            </div>
+          </div>
+          <div class="admin-switch-row">
+            <span data-admin-toggle-label>—</span>
+            <button type="button" class="ios-switch" data-admin-toggle role="switch" aria-checked="true">
+              <span class="ios-knob" aria-hidden="true"></span>
+            </button>
+          </div>
+          <p class="suggest-note" data-admin-panel-note role="status"></p>
+          <p class="admin-session" data-admin-i18n="session">Esta sesión no se guarda. Al cerrar el panel hay que entrar otra vez.</p>
+          <div class="suggest-actions">
+            <button type="button" class="btn ghost" data-admin-logout data-admin-i18n="logout">Cerrar sesión</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <script src="app.js"></script>
+    <script src="extras.js" defer></script>
+    <script src="ui.js" defer></script>
+    <script src="suggest.js" defer></script>
+    <script src="admin.js" defer></script>
+  </body>
+</html>
