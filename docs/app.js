@@ -4,15 +4,15 @@ const FALLBACK = {
   "appName": "Mortal Reader",
   "versionName": "0.4.1",
   "sitesEnabled": 237,
-  "updatedAt": "2026-12-03T15:10:32Z",
-  "commit": "2336220",
+  "updatedAt": "2026-12-20T22:08:11Z",
+  "commit": "383c996",
   "release": {
-    "name": "Stable",
-    "tag": "V0.4.1",
-    "body": "Restauración",
-    "publishedAt": "2026-12-02T08:17:52Z",
-    "url": "https://github.com/Lenoxlkz/Mortal-Reader-App/releases/tag/V0.4.1",
-    "downloadUrl": "https://github.com/Lenoxlkz/Mortal-Reader-App/releases/download/V0.4.1/Mortal_Reader_v0.4.1.APK"
+    "name": "Restore update ",
+    "tag": "v0.4.2",
+    "body": "Restauración completa. \r\nAnti-adblocker mejorado.",
+    "publishedAt": "2026-12-20T22:08:00Z",
+    "url": "https://github.com/Lenoxlkz/Mortal-Reader-App/releases/tag/v0.4.2",
+    "downloadUrl": "https://github.com/Lenoxlkz/Mortal-Reader-App/releases/download/v0.4.2/Mortal_Reader_v0.4.2.12.APK"
   },
   "repo": "https://github.com/Lenoxlkz/Mortal-Reader-App"
 };
