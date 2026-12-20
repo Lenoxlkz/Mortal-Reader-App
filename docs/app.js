@@ -2,10 +2,10 @@
 const FALLBACK = {
   "schema": 1,
   "appName": "Mortal Reader",
-  "versionName": "0.4.1",
+  "versionName": "0.4.2",
   "sitesEnabled": 237,
-  "updatedAt": "2026-12-20T22:08:11Z",
-  "commit": "383c996",
+  "updatedAt": "2026-12-20T22:08:30Z",
+  "commit": "e292355",
   "release": {
     "name": "Restore update ",
     "tag": "v0.4.2",
